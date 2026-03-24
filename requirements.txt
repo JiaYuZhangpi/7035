@@ -1,0 +1,6 @@
+openai
+python-dotenv
+tiktoken
+streamlit
+azure-ai-projects
+azure-identity
